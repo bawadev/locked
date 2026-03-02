@@ -1,0 +1,559 @@
+{
+  "version": "1.0.0",
+  "description": "Default filter hierarchy for Locked - Premium Men's T-Shirts",
+  "filters": [
+    {
+      "name": "Men",
+      "level": 0,
+      "parents": [],
+      "description": "Men's products",
+      "isFeatured": true
+    },
+    {
+      "name": "T-Shirts",
+      "level": 0,
+      "parents": [],
+      "description": "Premium t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Neckline",
+      "level": 1,
+      "parents": [],
+      "description": "T-shirt neck styles",
+      "isFeatured": true
+    },
+    {
+      "name": "Crew Neck",
+      "level": 2,
+      "parents": ["Neckline"],
+      "description": "Classic crew neck t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "V-Neck",
+      "level": 2,
+      "parents": ["Neckline"],
+      "description": "V-neck neckline t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Polo",
+      "level": 2,
+      "parents": ["Neckline"],
+      "description": "Polo collar t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Henley",
+      "level": 2,
+      "parents": ["Neckline"],
+      "description": "Button-placket henley t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Scoop Neck",
+      "level": 2,
+      "parents": ["Neckline"],
+      "description": "Scoop neckline t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Fit",
+      "level": 1,
+      "parents": [],
+      "description": "T-shirt fit styles",
+      "isFeatured": true
+    },
+    {
+      "name": "Slim Fit",
+      "level": 2,
+      "parents": ["Fit"],
+      "description": "Slim fitting t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Regular Fit",
+      "level": 2,
+      "parents": ["Fit"],
+      "description": "Regular fitting t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Relaxed Fit",
+      "level": 2,
+      "parents": ["Fit"],
+      "description": "Relaxed fitting t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Oversized",
+      "level": 2,
+      "parents": ["Fit"],
+      "description": "Oversized t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Material",
+      "level": 1,
+      "parents": [],
+      "description": "Fabric materials",
+      "isFeatured": true
+    },
+    {
+      "name": "100% Cotton",
+      "level": 2,
+      "parents": ["Material"],
+      "description": "Pure cotton t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Cotton Blend",
+      "level": 2,
+      "parents": ["Material"],
+      "description": "Cotton blend t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Performance",
+      "level": 2,
+      "parents": ["Material"],
+      "description": "Performance fabric t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Organic Cotton",
+      "level": 2,
+      "parents": ["Material"],
+      "description": "Organic cotton t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Tri-Blend",
+      "level": 2,
+      "parents": ["Material"],
+      "description": "Tri-blend fabric t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Sleeve Length",
+      "level": 1,
+      "parents": [],
+      "description": "Sleeve length options",
+      "isFeatured": true
+    },
+    {
+      "name": "Short Sleeve",
+      "level": 2,
+      "parents": ["Sleeve Length"],
+      "description": "Short sleeve t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Long Sleeve",
+      "level": 2,
+      "parents": ["Sleeve Length"],
+      "description": "Long sleeve t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Sleeveless",
+      "level": 2,
+      "parents": ["Sleeve Length"],
+      "description": "Sleeveless t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Style",
+      "level": 1,
+      "parents": [],
+      "description": "T-shirt styles",
+      "isFeatured": true
+    },
+    {
+      "name": "Solid Colors",
+      "level": 2,
+      "parents": ["Style"],
+      "description": "Solid color t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Graphic Tees",
+      "level": 2,
+      "parents": ["Style"],
+      "description": "Graphic print t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Printed",
+      "level": 2,
+      "parents": ["Style"],
+      "description": "Printed pattern t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Striped",
+      "level": 2,
+      "parents": ["Style"],
+      "description": "Striped t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Plain",
+      "level": 2,
+      "parents": ["Style"],
+      "description": "Plain basic t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Pocket Tees",
+      "level": 2,
+      "parents": ["Style"],
+      "description": "Pocket t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Color",
+      "level": 1,
+      "parents": [],
+      "description": "Color options",
+      "isFeatured": true
+    },
+    {
+      "name": "Black",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Black t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "White",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "White t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Navy",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Navy blue t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Gray",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Gray t-shirts",
+      "isFeatured": true
+    },
+    {
+      "name": "Charcoal",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Charcoal gray t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Blue",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Blue t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Green",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Green t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Red",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Red t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Earth Tones",
+      "level": 2,
+      "parents": ["Color"],
+      "description": "Earth tone t-shirts",
+      "isFeatured": false
+    },
+    {
+      "name": "Casual",
+      "level": 0,
+      "parents": [],
+      "description": "Casual everyday t-shirts",
+      "category": "style",
+      "isFeatured": true
+    },
+    {
+      "name": "Formal",
+      "level": 0,
+      "parents": [],
+      "description": "Formal polo t-shirts",
+      "category": "style",
+      "isFeatured": false
+    },
+    {
+      "name": "Sports",
+      "level": 0,
+      "parents": [],
+      "description": "Athletic performance t-shirts",
+      "category": "style",
+      "isFeatured": true
+    },
+    {
+      "name": "Summer",
+      "level": 0,
+      "parents": [],
+      "description": "Summer collection t-shirts",
+      "category": "season",
+      "isFeatured": true
+    },
+    {
+      "name": "Winter",
+      "level": 0,
+      "parents": [],
+      "description": "Long sleeve winter t-shirts",
+      "category": "season",
+      "isFeatured": false
+    },
+    {
+      "name": "New Arrivals",
+      "level": 0,
+      "parents": [],
+      "description": "Newly added t-shirts",
+      "category": "special",
+      "isFeatured": true
+    },
+    {
+      "name": "Best Sellers",
+      "level": 0,
+      "parents": [],
+      "description": "Top selling t-shirts",
+      "category": "special",
+      "isFeatured": true
+    },
+    {
+      "name": "Premium Quality",
+      "level": 0,
+      "parents": [],
+      "description": "Premium quality t-shirts",
+      "category": "special",
+      "isFeatured": false
+    }
+  ],
+  "premiumBrands": [
+    "Locked",
+    "Premium Basics",
+    "Essential Tees",
+    "Comfort Fit"
+  ],
+  "categoryMappings": {
+    "TSHIRT": [
+      "T-Shirts",
+      "Men"
+    ],
+    "CREW": [
+      "Crew Neck",
+      "Neckline",
+      "T-Shirts"
+    ],
+    "VNECK": [
+      "V-Neck",
+      "Neckline",
+      "T-Shirts"
+    ],
+    "POLO": [
+      "Polo",
+      "Neckline",
+      "T-Shirts",
+      "Formal"
+    ],
+    "HENLEY": [
+      "Henley",
+      "Neckline",
+      "T-Shirts"
+    ]
+  },
+  "genderMappings": {
+    "MEN": "Men",
+    "UNISEX": "Men"
+  },
+  "productNamePatterns": {
+    "t-shirt": [
+      "T-Shirts",
+      "Men",
+      "Casual"
+    ],
+    "tee": [
+      "T-Shirts",
+      "Men",
+      "Casual"
+    ],
+    "crew": [
+      "Crew Neck",
+      "Neckline",
+      "T-Shirts"
+    ],
+    "v-neck": [
+      "V-Neck",
+      "Neckline",
+      "T-Shirts"
+    ],
+    "polo": [
+      "Polo",
+      "Neckline",
+      "T-Shirts",
+      "Formal"
+    ],
+    "henley": [
+      "Henley",
+      "Neckline",
+      "T-Shirts"
+    ],
+    "slim": [
+      "Slim Fit",
+      "Fit"
+    ],
+    "regular": [
+      "Regular Fit",
+      "Fit"
+    ],
+    "relaxed": [
+      "Relaxed Fit",
+      "Fit"
+    ],
+    "oversized": [
+      "Oversized",
+      "Fit"
+    ],
+    "cotton": [
+      "100% Cotton",
+      "Material"
+    ],
+    "organic": [
+      "Organic Cotton",
+      "Material"
+    ],
+    "performance": [
+      "Performance",
+      "Material",
+      "Sports"
+    ],
+    "blend": [
+      "Cotton Blend",
+      "Material"
+    ],
+    "short sleeve": [
+      "Short Sleeve",
+      "Sleeve Length"
+    ],
+    "long sleeve": [
+      "Long Sleeve",
+      "Sleeve Length",
+      "Winter"
+    ],
+    "sleeveless": [
+      "Sleeveless",
+      "Sleeve Length"
+    ],
+    "solid": [
+      "Solid Colors",
+      "Style"
+    ],
+    "graphic": [
+      "Graphic Tees",
+      "Style"
+    ],
+    "printed": [
+      "Printed",
+      "Style"
+    ],
+    "plain": [
+      "Plain",
+      "Style"
+    ],
+    "pocket": [
+      "Pocket Tees",
+      "Style"
+    ],
+    "black": [
+      "Black",
+      "Color"
+    ],
+    "white": [
+      "White",
+      "Color"
+    ],
+    "navy": [
+      "Navy",
+      "Color"
+    ],
+    "gray": [
+      "Gray",
+      "Color"
+    ],
+    "grey": [
+      "Gray",
+      "Color"
+    ],
+    "charcoal": [
+      "Charcoal",
+      "Color"
+    ],
+    "blue": [
+      "Blue",
+      "Color"
+    ],
+    "green": [
+      "Green",
+      "Color"
+    ],
+    "red": [
+      "Red",
+      "Color"
+    ],
+    "athletic": [
+      "Sports",
+      "Performance",
+      "Material"
+    ],
+    "gym": [
+      "Sports",
+      "Performance",
+      "Material"
+    ],
+    "summer": [
+      "Summer",
+      "Short Sleeve"
+    ],
+    "winter": [
+      "Winter",
+      "Long Sleeve"
+    ],
+    "casual": [
+      "Casual"
+    ],
+    "formal": [
+      "Formal",
+      "Polo"
+    ],
+    "premium": [
+      "Premium Quality"
+    ],
+    "basic": [
+      "Plain",
+      "Style"
+    ],
+    "essential": [
+      "Plain",
+      "Solid Colors",
+      "Style"
+    ]
+  }
+}

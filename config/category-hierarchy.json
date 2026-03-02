@@ -1,0 +1,183 @@
+{
+  "$schema": "Category hierarchy configuration for Locked - Premium Men's T-Shirts",
+  "description": "Men's t-shirt focused category hierarchy for Locked",
+  "filters": [
+    {
+      "name": "Men's T-Shirts",
+      "level": 0,
+      "parents": []
+    },
+    {
+      "name": "Neckline",
+      "level": 1,
+      "parents": ["Men's T-Shirts"]
+    },
+    {
+      "name": "Crew Neck",
+      "level": 2,
+      "parents": ["Neckline", "Men's T-Shirts"]
+    },
+    {
+      "name": "V-Neck",
+      "level": 2,
+      "parents": ["Neckline", "Men's T-Shirts"]
+    },
+    {
+      "name": "Polo",
+      "level": 2,
+      "parents": ["Neckline", "Men's T-Shirts"]
+    },
+    {
+      "name": "Henley",
+      "level": 2,
+      "parents": ["Neckline", "Men's T-Shirts"]
+    },
+    {
+      "name": "Scoop Neck",
+      "level": 2,
+      "parents": ["Neckline", "Men's T-Shirts"]
+    },
+    {
+      "name": "Fit",
+      "level": 1,
+      "parents": ["Men's T-Shirts"]
+    },
+    {
+      "name": "Slim Fit",
+      "level": 2,
+      "parents": ["Fit", "Men's T-Shirts"]
+    },
+    {
+      "name": "Regular Fit",
+      "level": 2,
+      "parents": ["Fit", "Men's T-Shirts"]
+    },
+    {
+      "name": "Relaxed Fit",
+      "level": 2,
+      "parents": ["Fit", "Men's T-Shirts"]
+    },
+    {
+      "name": "Oversized",
+      "level": 2,
+      "parents": ["Fit", "Men's T-Shirts"]
+    },
+    {
+      "name": "Material",
+      "level": 1,
+      "parents": ["Men's T-Shirts"]
+    },
+    {
+      "name": "100% Cotton",
+      "level": 2,
+      "parents": ["Material", "Men's T-Shirts"]
+    },
+    {
+      "name": "Cotton Blend",
+      "level": 2,
+      "parents": ["Material", "Men's T-Shirts"]
+    },
+    {
+      "name": "Performance",
+      "level": 2,
+      "parents": ["Material", "Men's T-Shirts"]
+    },
+    {
+      "name": "Organic Cotton",
+      "level": 2,
+      "parents": ["Material", "Men's T-Shirts"]
+    },
+    {
+      "name": "Tri-Blend",
+      "level": 2,
+      "parents": ["Material", "Men's T-Shirts"]
+    },
+    {
+      "name": "Sleeve Length",
+      "level": 1,
+      "parents": ["Men's T-Shirts"]
+    },
+    {
+      "name": "Short Sleeve",
+      "level": 2,
+      "parents": ["Sleeve Length", "Men's T-Shirts"]
+    },
+    {
+      "name": "Long Sleeve",
+      "level": 2,
+      "parents": ["Sleeve Length", "Men's T-Shirts"]
+    },
+    {
+      "name": "Sleeveless",
+      "level": 2,
+      "parents": ["Sleeve Length", "Men's T-Shirts"]
+    },
+    {
+      "name": "Style",
+      "level": 1,
+      "parents": ["Men's T-Shirts"]
+    },
+    {
+      "name": "Solid Colors",
+      "level": 2,
+      "parents": ["Style", "Men's T-Shirts"]
+    },
+    {
+      "name": "Graphic Tees",
+      "level": 2,
+      "parents": ["Style", "Men's T-Shirts"]
+    },
+    {
+      "name": "Printed",
+      "level": 2,
+      "parents": ["Style", "Men's T-Shirts"]
+    },
+    {
+      "name": "Striped",
+      "level": 2,
+      "parents": ["Style", "Men's T-Shirts"]
+    },
+    {
+      "name": "Plain",
+      "level": 2,
+      "parents": ["Style", "Men's T-Shirts"]
+    },
+    {
+      "name": "Pocket Tees",
+      "level": 2,
+      "parents": ["Style", "Men's T-Shirts"]
+    }
+  ],
+  "examples": {
+    "extended_hierarchy": {
+      "description": "Example: Add more specific categories",
+      "filters": [
+        {
+          "name": "Color",
+          "level": 1,
+          "parents": ["Men's T-Shirts"]
+        },
+        {
+          "name": "Black",
+          "level": 2,
+          "parents": ["Color", "Men's T-Shirts"]
+        },
+        {
+          "name": "White",
+          "level": 2,
+          "parents": ["Color", "Men's T-Shirts"]
+        },
+        {
+          "name": "Navy",
+          "level": 2,
+          "parents": ["Color", "Men's T-Shirts"]
+        },
+        {
+          "name": "Gray",
+          "level": 2,
+          "parents": ["Color", "Men's T-Shirts"]
+        }
+      ]
+    }
+  }
+}
